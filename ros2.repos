@@ -42,7 +42,7 @@ repositories:
   eclipse-cyclonedds/cyclonedds:
     type: git
     url: https://github.com/eclipse-cyclonedds/cyclonedds.git
-    version: releases/11.0.x
+    version: releases/11.1.x
   eclipse-iceoryx/iceoryx:
     type: git
     url: https://github.com/eclipse-iceoryx/iceoryx.git
@@ -284,10 +284,6 @@ repositories:
     type: git
     url: https://github.com/ros2/rcutils.git
     version: rolling
-  ros2/realtime_support:
-    type: git
-    url: https://github.com/ros2/realtime_support.git
-    version: rolling
   ros2/resource_retriever_service:
     type: git
     url: https://github.com/ros2/resource_retriever_service.git
@@ -407,10 +403,6 @@ repositories:
   ros2/test_interface_files:
     type: git
     url: https://github.com/ros2/test_interface_files.git
-    version: rolling
-  ros2/tlsf:
-    type: git
-    url: https://github.com/ros2/tlsf.git
     version: rolling
   ros2/unique_identifier_msgs:
     type: git
